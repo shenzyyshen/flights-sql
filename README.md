@@ -17,3 +17,20 @@ python main.py
 ```
 
 Requires a `flights.sqlite3` database file in the `Data/` folder.
+
+## Project Structure
+
+```
+flights-sql/
+├── main.py          # CLI menu and user input handling
+├── flights_data.py  # Data layer — all SQL queries
+├── flights_sql1.py  # Earlier version: basic delayed flights query
+└── requirements.txt
+```
+
+## Key Learnings
+
+- Separating SQL into a data layer keeps the UI code clean
+- Parameterized queries with SQLAlchemy prevent SQL injection
+- Function dispatch dict maps menu numbers to functions cleanly
+- `row._mapping` converts SQLAlchemy rows to dict-like objects for safe key access
