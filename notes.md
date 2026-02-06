@@ -9,3 +9,8 @@
 - SQL params are passed as a dict: `{"id": flight_id}`
 - SQLAlchemy binds them safely — prevents SQL injection
 - `:param_name` syntax in the SQL string matches dict keys
+
+## Function Dispatch Dictionary
+- `FUNCTIONS = {1: (func, "label"), ...}` maps menu numbers to (function, description) tuples
+- `show_menu_and_get_input()` returns the selected function pointer
+- `choice_func()` in main() calls whatever function was selected — clean and extensible
