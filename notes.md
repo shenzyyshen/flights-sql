@@ -14,3 +14,8 @@
 - `FUNCTIONS = {1: (func, "label"), ...}` maps menu numbers to (function, description) tuples
 - `show_menu_and_get_input()` returns the selected function pointer
 - `choice_func()` in main() calls whatever function was selected — clean and extensible
+
+## Date Parsing
+- `datetime.strptime(input, '%d/%m/%Y')` validates the format strictly
+- Extracts day, month, year for use in `strftime()` SQL comparisons
+- ValueError on bad input is caught and re-prompts the user
